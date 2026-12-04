@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAN EWO | Gaming Service</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #061426;
+  color: white;
+}
+
+header {
+  background: #0b203b;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #164778;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #55aaff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background:
+    radial-gradient(ellipse at top, #164778, #061426 70%);
+}
+
+.hero h1 {
+  font-size: 38px;
+  color: #65b8ff;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #b5c9df;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: #2389ed;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 18px #2389ed55;
+}
+
+section {
+  padding: 55px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #65b8ff;
+  font-size: 27px;
+}
+
+.card {
+  background: linear-gradient(145deg,#102c4c,#0b2038);
+  padding: 22px;
+  margin-bottom: 16px;
+  border: 1px solid #24517d;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card h3 {
+  color: #65b8ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #bdcfe2;
+  line-height: 1.7;
+}
+
+.price {
+  color: #69c0ff;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.note {
+  color: #9bb5d1;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+.testimonial {
+  text-align: center;
+  border: 1px dashed #3675ac;
+  padding: 25px;
+  border-radius: 12px;
+  color: #b5c9df;
+}
+
+.payment {
+  text-align: center;
+  background: #102c4c;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.payment h3 {
+  color: #65b8ff;
+  margin-bottom: 12px;
+}
+
+footer {
+  background: #0b203b;
+  padding: 30px 15px;
+  text-align: center;
+  color: #9bb5d1;
+  font-size: 12px;
+  line-height: 2;
+  border-top: 1px solid #24517d;
+}
+
+@media(max-width: 400px) {
+  nav a {
+    font-size: 10px;
+    margin-left: 5px;
+  }
+  .logo {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SAN EWO.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#harga">Harga</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>SAN EWO</h1>
+  <p>GAMING BOOSTING SERVICE</p>
+
+  <br>
+
+  <h2>Your Account,<br>Our Responsibility.</h2>
+
+  <p>
+    Layanan joki Genshin Impact.<br>
+    Praktis, profesional dan terpercaya.
+  </p>
+
+  <a href="#harga" class="btn">
+    EXPLORE SERVICES
+  </a>
+</div>
+
+<section id="layanan">
+  <h2 class="heading">OUR SERVICES</h2>
+
+  <div class="card">
+    <h3>Character Level Up</h3>
+    <p>Jasa menaikkan level karakter dari 1 sampai 90.</p>
+  </div>
+
+  <div class="card">
+    <h3>World Material Farming</h3>
+    <p>Farming material dunia seperti bunga, ore dan lainnya.</p>
+  </div>
+
+  <div class="card">
+    <h3>Account Maintenance</h3>
+    <p>Jasa rawat akun termasuk Daily Commission.</p>
+  </div>
+
+  <div class="card">
+    <h3>Exploration / IF</h3>
+    <p>Jasa eksplorasi sesuai kondisi map akun.</p>
+  </div>
+
+  <div class="card">
+    <h3>Story Quest</h3>
+    <p>Jasa menyelesaikan Story Quest berdasarkan permintaan.</p>
+  </div>
+
+  <div class="card">
+    <h3>Talent Material Farming</h3>
+    <p>Farming material untuk menaikkan talent karakter.</p>
+  </div>
+</section>
+
+<section id="harga">
+  <h2 class="heading">PRICE LIST</h2>
+
+  <div class="card">
+    <h3>Character Level Up</h3>
+    <p>B5 (1–90)</p>
+    <div class="price">Rp50.000</div>
+    <p>B4 (1–90)</p>
+    <div class="price">Rp45.000</div>
+  </div>
+
+  <div class="card">
+    <h3>World Material Farming</h3>
+    <p>186 Material</p>
+    <div class="price">Rp25.000</div>
+    <p>Per 1 Material</p>
+    <div class="price">Rp250</div>
+  </div>
+
+  <div class="card">
+    <h3>Account Maintenance</h3>
+    <p>1 Hari</p>
+    <div class="price">Rp3.000</div>
+    <p>3 Hari</p>
+    <div class="price">Rp10.000</div>
+    <p>1 Minggu</p>
+    <div class="price">Rp25.000</div>
+    <p>1 Bulan</p>
+    <div class="price">Rp75.000</div>
+    <p class="note">Termasuk Daily Commission.</p>
+  </div>
+
+  <div class="card">
+    <h3>Exploration / IF</h3>
+    <p>Map Low — 1 IF</p>
+    <div class="price">Rp2.000</div>
+    <p>Map High — 1 IF</p>
+    <div class="price">Rp3.000</div>
+    <p class="note">Harga berdasarkan kondisi map.
+    Kirim screenshot map terlebih dahulu.</p>
+  </div>
+
+  <div class="card">
+    <h3>Story Quest</h3>
+    <p>Harga berdasarkan quest dan tingkat kesulitan.</p>
+    <div class="price">By Request</div>
+  </div>
+
+  <div class="card">
+    <h3>Talent Material Farming</h3>
+    <p>Talent 1–10</p>
+    <div class="price">Rp35.000</div>
+    <p class="note">Usahakan tersedia Resin yang cukup.</p>
+  </div>
+</section>
+
+<section id="testimoni">
+  <h2 class="heading">TESTIMONIALS</h2>
+  <div class="testimonial">
+    <h3>Customer Feedback</h3>
+    <p>Terima kasih telah mempercayakan akunmu kepada SAN EWO.</p>
+    <p class="note">Testimoni pelanggan akan ditampilkan di sini.</p>
+  </div>
+</section>
+
+<section id="payment">
+  <h2 class="heading">PAYMENT</h2>
+  <div class="payment">
+    <h3>DANA / QRIS</h3>
+    <p>Pembayaran dilakukan sesuai kesepakatan order.</p>
+    <p class="note">Kirim bukti pembayaran kepada admin.</p>
+    <p class="note">QR pembayaran akan ditambahkan di sini.</p>
+  </div>
+</section>
+
+<section id="order">
+  <h2 class="heading">ORDER NOW</h2>
+  <div class="payment">
+    <h3>Ready to Order?</h3>
+    <p>Hubungi admin SAN EWO untuk melakukan pemesanan.</p>
+
+    <a class="btn"
+   href="https://wa.me/6283822072793?text=mau+joki"
+   target="_blank">
+   CONTACT ADMIN
+    </a>
+    </>
+  </div>
+</section>
+
+<footer>
+  <h3>SAN EWO</h3>
+  Gaming Boosting Service
+  <br>
+  Your Account, Our Responsibility.
+  <br>
+  © 2026 SAN EWO. All Rights Reserved.
+</footer>
+
+</body>
+</html>
